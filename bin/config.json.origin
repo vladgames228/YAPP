@@ -1,0 +1,57 @@
+{
+  "selected_printer": "",
+  "printers": {
+    "Anycubic Photon Mono M7 Max": {
+      "print_x_mm": 297.5,
+      "print_y_mm": 164.0,
+      "res_x": 6480,
+      "res_y": 3600,
+      "extension": "pm7m",
+      "rle": "pw0Img",
+      "b_cu_top": 30,
+      "b_cu_side": 0,
+      "f_cu_top": 30,
+      "f_cu_side": 0,
+      "exposure_s": 45,
+      "preview_max_size": 200
+    },
+    "Anycubic Photon Mono M7 Pro": {
+      "print_x_mm": 223.64,
+      "print_y_mm": 126.48,
+      "res_x": 13312,
+      "res_y": 5120,
+      "extension": "pwsz",
+      "rle": "pwszimg",
+      "b_cu_top": 0,
+      "b_cu_side": 0,
+      "f_cu_top": 0,
+      "f_cu_side": 0,
+      "exposure_s": 45,
+      "preview_max_size": 200
+    },
+    "Anycubic Photon Mono M7": {
+      "print_x_mm": 223.64,
+      "print_y_mm": 126.48,
+      "res_x": 13312,
+      "res_y": 5120,
+      "extension": "pm7",
+      "rle": "pwszimg",
+      "b_cu_top": 0,
+      "b_cu_side": 0,
+      "f_cu_top": 0,
+      "f_cu_side": 0,
+      "exposure_s": 45,
+      "preview_max_size": 200
+    }
+  },
+  "mask_generator": {
+    "preview_border_percent": 15,
+    "f_cu_color": [200, 52, 52],
+    "b_cu_color": [77, 127, 196],
+    "preview_background_color": [0, 16, 35],
+    "clone_count": 1,
+    "clone_direction": 0,
+    "clone_spacing_mm": 3,
+    "output_dir": ""
+  }
+}

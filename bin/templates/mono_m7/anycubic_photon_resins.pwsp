@@ -1,0 +1,36 @@
+{
+  "version": "3",
+  "machine_type": {
+    "version": "3",
+    "name": "name",
+    "res_x": 0,
+    "res_y": 0,
+    "print_xsize": 0,
+    "print_ysize": 0,
+    "property": 0
+  },
+  "machine_extern": {
+    "version": "3",
+    "user_resins": [
+      {
+        "version": "2",
+        "property": {
+          "name": "qwerty"
+        },
+        "slice_extpara": {
+          "intelli_mode": 0
+        },
+        "slicepara": {
+          "bott_layers": 0,
+          "exposure_time": 0,
+          "zthick": 0.05,
+          "off_time": 0,
+          "zdown_speed": 10.0,
+          "zup_height": 1.0,
+          "zup_speed": 10.0
+        }
+      }
+    ],
+    "active_resins": ["qwerty"]
+  }
+}
